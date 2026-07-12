@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>古代デジタルブック</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <img id="imgA" class="page-layer" src="ichiran.jpg" alt="">
+  <img id="imgB" class="page-layer" src="" alt="">
+
+  <!-- 一覧画面オーバーレイ -->
+  <div id="ichiran-overlay">
+   <video id="top-video" autoplay muted playsinline loop></video>
+    <img id="hatena-1" class="hatena-img" src="hatena.png" alt="?">
+  </div>
+
+  <!-- 動画ポップアップ -->
+  <div id="video-popup">
+    <div id="video-overlay"></div>
+    <div id="video-container">
+  <video id="video-player" controls playsinline></video>
+  <button id="video-close">✕ 閉じる</button>
+</div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
